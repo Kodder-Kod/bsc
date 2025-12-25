@@ -38,7 +38,7 @@ const Dashboard = () => {
   const theme = useUserTheme((state) => state.userTheme)
 
   // State to track the selected category
-  const [selectedCategory, setSelectedCategory] = useState("Canteen");
+  const [selectedCategory, setSelectedCategory] = useState("Shop");
 
   /////// Select box   mostly for employees
   const [selectEmployee, setSelectEmployee] = useState("");
